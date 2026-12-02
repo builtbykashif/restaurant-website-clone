@@ -1,0 +1,2050 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    
+    <title>Restaurant</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Play" rel="stylesheet">
+    
+    <style>
+    *{
+        margin: 0px;
+        padding: 0px;
+    }
+    header{
+        display: flex;
+        flex-direction: row;
+        height: 65px;
+        justify-content: space-evenly;
+        align-items: center;
+        background-color: #000;
+        position: fixed;
+        z-index: 100;
+        top: 0;
+        width: 100%;
+    }
+    .header-div nav ul{
+        display: flex;
+        flex-direction: row;
+        gap: 28px;
+        list-style-type: none;
+    }
+    .header-div nav ul a{
+        text-decoration: none;
+        color: #ffffffb3;
+        font-size: 16px;
+        font-weight: 400;
+        font-family:Inconsolata;
+        line-height: 24px;
+    }
+    .header-div nav ul a :hover {
+        text-decoration: none;
+        color: #ffffff;
+        font-size: 17px;
+        font-weight: 500;
+        font-family:Inconsolata;
+        line-height: 24px;
+        transition: 0.1s;
+    }
+
+    header div button{
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-left: 48px;
+        padding-right: 48px;
+        border-width: 2px;
+        border-style: solid;
+        background-color: transparent;
+        color: #ffc554;
+        border-color: #ffc554;
+        border-radius: 4px;
+        font-size: 14px;  
+        font-weight: 700;
+        line-height: 24px;
+        font-family:Inconsolata,;
+    }
+    .header-button :hover{
+        color: #ffffff;
+        cursor: pointer;
+        border-color:#ffffff;
+        transition: 0.2s;
+    }
+    .hero-section{
+        margin-top: 56px;
+        width: 1261px;
+        height: 562px;
+        display: flex;
+        flex-direction: row;
+        background-image: url(images/Vector.png);
+        background-size: contain;
+        background-position: left;
+        background-repeat: no-repeat;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+    .hero-section .hero-one{
+        width: 420px;
+        height: 356px;
+
+    }
+    .hero-section .hero-two{
+        width: 525px;
+        height: 307px;
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-top: 64px;
+        margin-left: 105px;
+    }
+    .hero-one .h-child-one{
+        width: 356px;
+        height: 356px;
+        margin-top: 20px;
+    }
+    .hero-two .hero-heading{
+        margin-bottom: 8px;
+    }
+    .hero-two .s-one{
+        color: #000;
+        font-size: 39px;
+        font-weight: 300;
+        line-height: 46px;
+        font-family: Merriweather;
+    }
+    .hero-two .s-two{
+        color: #000;
+        font-size: 39px;
+        font-weight: 900;
+        line-height: 46px;
+        font-family: Merriweather;
+    }
+    .hero-two .hero-para{
+        width: 493px;
+        height:88px; 
+        color: #5e6e82;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        font-family: Inconsolata;
+        margin-bottom: 16px;
+    }
+    .hero-two .hero-button{
+        width: 493px;
+        height:54px; 
+    }
+    .hero-two .h-button-one{
+        padding-right: 45px;
+        padding-left: 45px;
+        padding-bottom: 5px;
+        padding-top: 5px;
+        margin-right: 16px;
+        border: 1px solid #ffc554;
+        background-color: #ffc554;
+        border-radius: 4px;
+        color: #4d5969;
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 700;
+        font-family: Inconsolata;
+    }
+    .hero-two .h-button-one:hover{
+        color: #162231;
+        border: 1px solid #ffc554;
+        background-color: #ffb011;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .hero-two .h-button-two{
+        padding-right: 45px;
+        padding-left: 45px;
+        padding-bottom: 5px;
+        padding-top: 5px;
+        border: 2px solid #ffc554;
+        background-color: transparent;
+        border-radius: 4px;
+        color: #ffc554;
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 700;
+        font-family: Inconsolata;
+    }
+    .hero-two .h-button-two:hover{
+        color: #162231;
+        border: 1px solid #162231;
+        border-radius: 6px;
+        /* background-color: #ffb011; */
+        cursor: pointer;
+        transition: 0.8s;
+
+
+    }
+
+    .menu-section{
+        width: 1265px;
+        height: 498px;
+        padding-top: 120px;
+        padding-bottom: 120px;
+    }
+    .menu-section .menu-div{
+        width: 1110px;
+        height: 498px;
+        padding-left: 15px;
+        padding-right: 15px;
+        margin-left: 62px;
+        margin-right: 62px;
+        display: flex;
+        flex-direction: column;
+    }
+    .menu-section .menu-heading{
+        width: 1110px;
+        height:  96px;
+        margin-bottom: 64px; 
+        align-content: center;
+        justify-content: center;
+        justify-items: center;
+    }
+    .menu-section .menu-heading p{
+        margin-bottom: 4px;
+        color: #232e3c;
+        font-family: Inconsolata;
+        font-size: 25px;
+        font-weight: 700;
+        line-height: 37px;
+    }
+    .menu-section .menu-heading h2{
+        color: #000;
+        font-size: 39px;
+        font-weight: 700;
+        font-family: Merriweather;
+        line-height: 46px;
+    }
+    .menu-section .menu-img{
+        width: 1140px;
+        height: 338px;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+    .menu-section .inner-div{
+        width: 1110px;
+        height: 338px;
+        margin-left: -15px;
+        margin-right: -15px;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+    .menu-section .slides{
+        width: 270px;
+        height: 337px;
+        margin-right: 10px;
+    }
+    .menu-section .slide-one{
+        background-image: url(images/bowl-delicious-dinner.png);
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+        border-radius: 9px;
+        
+    }
+    .slide-one p{
+        opacity: 0;
+        justify-self: center;
+        transition: 0.7s;
+        /* margin-left: -48px; */
+        
+    }
+    .slide-one h1{
+        opacity: 0;
+        justify-self: center;
+        transition: 0.7s;
+        text-align: center;
+
+    }
+    .slide-one:hover{
+        p{
+        color: #fff;
+        font-size: 25px;
+        font-weight: 700;
+        line-height: 30px;
+        font-family: Inconsolata;
+        margin-top: 240px;
+        opacity: 1;
+        text-align: center;
+        color: #ffffff;
+        background-color:#ffaa00a4;
+        width: 100%;
+
+    }
+        h1{
+        color: #fff;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 30px;
+        font-family: Inconsolata;
+        margin-buttom: 16px;
+        opacity: 1;
+        background-color:#ffaa00a4;
+        width: 100%;
+        
+
+    }
+    }
+    .menu-section .slide-two{
+        background-image: url(images/bowl-calcium-cereal.png);
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+        border-radius: 9px;
+    }
+    .slide-two p{
+        opacity: 0;
+        justify-self: center;
+        transition: 0.7s;
+        text-align: center;
+        width: 100%;
+    }
+    .slide-two h1{
+        opacity: 0;
+        justify-self: center;
+        transition: 0.7s;
+        text-align: center;
+        width: 100%;
+
+    }
+    .slide-two:hover{
+        p{
+        color: #fff;
+        font-size: 25px;
+        font-weight: 700;
+        line-height: 30px;
+        font-family: Inconsolata;
+        margin-top: 200px;
+        opacity: 1;
+        width: 100%;
+        background-color:#ffaa00a4;
+        margin-top: 240px;
+        width: 100%;
+
+
+    }
+        h1{
+        color: #fff;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 30px;
+        font-family: Inconsolata;
+        margin-bottom: 16px;
+        opacity: 1;
+        width: 100%;
+        background-color:#ffaa00a4;
+        width: 100%;
+
+
+    }
+    }
+    .menu-section .slide-three{
+        background-image: url(images/bread-bun-chopping-board.png);
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+        border-radius: 9px;
+    }
+    .slide-three p{
+        opacity: 0;
+        justify-self: center;
+        transition: 0.7s;
+        text-align: center;
+
+    }
+    .slide-three h1{
+        opacity: 0;
+        justify-self: center;
+        transition: 0.7s;
+        text-align: center;
+
+    }
+    .slide-three:hover{
+        p{
+        color: #fff;
+        font-size: 25px;
+        font-weight: 700;
+        line-height: 30px;
+        font-family: Inconsolata;
+        margin-top: 200px;
+        opacity: 1;
+        background-color:#ffaa00a4;
+        margin-top: 240px;
+        width: 100%;
+
+    }
+        h1{
+        color: #fff;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 30px;
+        font-family: Inconsolata;
+        margin-buttom: 16px;
+        opacity: 1;
+        background-color:#ffaa00a4;
+        width: 100%;
+
+    }
+
+    }
+    .menu-section .slide-four{
+        background-image: url(images/antioxidant-beverage-carrot-juice.png);
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+        border-radius: 9px;
+    }
+    .slide-four p{
+        opacity: 0;
+        justify-self: center;
+        transition: 0.7s;
+        text-align: center;
+
+    }
+    .slide-four h1{
+        opacity: 0;
+        justify-self: center;
+        transition: 0.7s;
+        text-align: center;
+    }
+    .slide-four:hover{
+        p{
+        color: #fff;
+        font-size: 25px;
+        font-weight: 700;
+        line-height: 30px;
+        font-family: Inconsolata;
+        margin-top: 200px;
+        opacity: 1;
+        margin-top: 240px;
+        background-color:#ffaa00a4;
+        width: 100%;
+
+    }
+        h1{
+        color: #fff;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 30px;
+        font-family: Inconsolata;
+        margin-buttom: 16px;
+        opacity: 1;
+        background-color:#ffaa00a4;
+        width: 100%;
+    }
+    }
+    .order-section{
+        width: 1265px;
+        height: 1030px;
+        padding-bottom: 120px;
+    }
+    .order-section-division{
+       width: 1140px;
+       height: 910px;
+       margin-left: 62.500px;
+       margin-right: 62.500px;
+       padding-right: 15px;
+       padding-left: 15px;
+    }
+    .final-division{
+        width: 1110px;
+        height: 910px;
+        padding-left: 15px;
+        padding-right: 15px;
+        display: flex;
+        flex-direction: column;
+    }
+    .icon-nav-bar{
+        width: 1110px;
+        height: 61px;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+    .mini-icon-boxes{
+        width: 72px;
+        height: 37px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        padding-left: 16px;
+        padding-right: 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .mini-icon-boxes span{
+        margin-top: 4px;
+        font-size: 16px;
+        font-weight: 700;
+        font-family: Inconsolata;
+        line-height: 16px;
+        color: #232e3c;
+    }
+    .order-items{
+        width: 1110px;
+        height: 819px;
+        margin-top: 30px;
+    }
+    .order-items img{
+        position: relative;
+        left: 910px;
+    }
+    .order-item-rows{
+        width: 1110px;
+        height: 579px;
+        display: flex;
+        flex-direction: row;
+        padding-bottom: 120px;
+    }
+    .order-row{
+        width: 369px;
+        height: 579px;
+        padding-left: 48px;
+        padding-right: 48px;
+        border-left: 2px solid #d8e2ef;
+        display: flex;
+        flex-direction: column;
+    }
+    .row-content-box{
+        width: 271px;
+        height: 123px;
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 28px;
+    }
+    .content-heading-box{
+        width: 271px;
+        height: 27px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .content-heading-box h6{
+        margin-right:28px;
+        margin-bottom: 8px;
+        color: #000;
+        font-size: 16px;
+        line-height: 19px;
+        font-weight: 700;
+        font-family: Merriweather;
+    }
+    .content-heading-box p{
+        color: #ff806e;
+        font-size: 16px;
+        font-family: Inconsolata;
+        font-weight: 700;
+        line-height: 24px;
+    }
+    .content-para-box{
+        width: 203px;
+        height: 96px;
+    }
+    .content-para-box p{
+        color: #748194;
+        font-size: 16px;
+        font-family:Inconsolata ;
+        font-weight: 400;
+        line-height: 24px;
+    }
+    .ordering-section{
+        width: 1265px;
+        height: 278px;
+        background-color: #0b1727;
+    }
+    .ordering-section-content{
+        width: 1265px;
+        height: 198px;
+        padding-top: 80px;
+    }
+    .ordering-section-content-division{
+        width: 1140px;
+        height: 198px;
+        padding-left: 15px;
+        padding-right: 15px;
+        margin-left: 62px;
+        margin-right: 62px;
+        display: flex;
+        flex-direction: row;
+    }
+    .ordering-section-img{
+        width: 255px;
+        height: 198px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .ordering-content-div{
+        width: 379px;
+        height: 198px;
+        margin-left: 38px;
+        padding-left: 15px;
+        padding-right: 15px;
+        padding-bottom: 80px;
+    }
+    .ordering-section-img img{
+        position: relative;
+        right: -25px;
+        top: -152px;
+        left: 15px;
+    }
+    .ordering-content-div p{
+        color: #ffc554;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 24px;
+        font-family: Inconsolata;
+        margin-bottom: 4px;
+    }
+    .ordering-content-div h4{
+        font-size: 25px;
+        font-weight: 500;
+        line-height: 30px;
+        color: #fff;
+        font-family: Merriweather;
+        margin-bottom: 8px;
+    }
+    .ordering-content-div button{
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-right: 52px;
+        padding-left: 52px;
+        background-color: #ffc554;
+        border: 1px solid #ffc554;
+        border-radius: 4px;
+        margin-top: 16px;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: #4d5969;
+    }
+    .ordering-section-content-division{
+        justify-content: center;
+    }
+    .ordering-content-div button:hover{
+        color: #162231;
+        /* border: 1px solid #ffc554; */
+        background-color: #ffb011;
+        cursor: pointer;
+        transition: 0.1s;
+
+    }
+    .hiring-section{
+        width: 1265px;
+        height: 778px;
+        padding-top: 120px;
+    }
+    .hiring-section-division{
+        width: 1140px;
+        height: 538px;
+        padding-right: 15px;
+        padding-left: 15px;
+        margin-left: 62.500px;
+        margin-right: 62.500px;
+        justify-items: center;
+    }
+    .hiring-section-content{
+        width: 760px;
+        height: 237px;
+        padding-right: 15px;
+        padding-left: 15px;
+        justify-items: center;
+    }
+    .hiring-section-content p{
+        font-size: 25px;
+        font-weight: 700;
+        line-height: 37px;
+        font-family: Inconsolata;
+        color: #232e3c;
+        margin-bottom: 4px;
+    }
+    .hiring-section-content h2{
+        font-size: 39px;
+        font-weight: 700;
+        line-height: 46px;
+        color: #000;
+        font-family: Merriweather;
+        margin-bottom: 8px;
+    }
+    .hiring-section-content .multiples-lines{
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        color: #5e6e82;
+        margin-top: 28px;
+        margin-bottom: 16px;
+        text-align: center;
+    }
+    .img-with-button{
+        width: 634px;
+        height: 237px;
+        padding: 20px;
+        display: flex;
+        flex-direction: row;
+        background-color: #ffffff;
+        box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.164), 0 6px 30px 0 rgba(0, 0, 0, 0.123);
+        margin-top: 64px;
+    }
+    .img-with-button-div{
+        width: 624px;
+        height: 197px;
+    }
+    .img-with-button-div button:hover{
+        color: #162231;
+        /* border: 1px solid #ffc554; */
+        background-color: #ffb011;
+        cursor: pointer;
+        transition: 0.1s;
+
+    }
+    .iwb-para p{
+        margin-top: 28px;
+        margin-bottom: 28px;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: #5e6e82;
+        text-align: center;
+    }
+    .iwb-para button{
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-left: 52px;
+        padding-right: 52px;
+        background-color: #ffc554;
+        color: #4d5969;
+        border-radius: 4px;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 24px;
+        border: 0px;
+        margin-left: 50px;
+    }
+    .gallery-section{
+        width: 1265px;
+        height: 680px;
+        padding-bottom: 120px;
+    }
+    .gallery-section-division{
+        width: 1140px;
+        height: 439px;
+        padding-right: 15px;
+        padding-left: 15px;
+        margin-right: 62.500px;
+        margin-left: 62.500px;
+        display: flex;
+        flex-direction: row;
+    }
+    .gallery-large-img{
+        width: 462px;
+        height: 418px;
+        padding-right: 8px;
+        padding-left: 8px;
+        border-radius: 4px;
+    }
+    .gallery-large-img img{
+        border-radius: 8px;
+    }
+    .gallery-small-images{
+        width: 647px;
+        height: 431px;
+        display: flex;
+        flex-direction: column;
+    }
+    .gallery-row-one{
+        width: 647px;
+        height: 215px;
+        display: flex;
+        flex-direction: row;
+    }
+    .gallery-row-two{
+        width: 647px;
+        height: 215px;
+        display: flex;
+        flex-direction: row;
+    }
+    .row-one-img-one{
+        width: 215px;
+        height: 199px;
+        padding-right: 8px;
+        padding-left: 8px;
+        margin-bottom: 16px;
+
+    }
+    .i-one img{
+        border-radius: 9px;
+    }
+    .about-us-section{
+        width: 1265px;
+        height: 1049px;
+        /* background-image: url(images/soup.png);
+        background-size: 40%;
+        background-position: right center;
+        background-repeat: no-repeat; */
+        margin-top: -120px;
+        display: flex;
+    }
+    .about-section-division{
+        width: 1140px;
+        height: 809px;
+        padding-left: 15px;
+        padding-right: 15px;
+        margin-left: 62.500px;
+        margin-right: 62.500px;
+        
+
+
+    }
+    .about-us-content{
+        width: 570px;
+        height: 809px;
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+    .about-us-heading{
+        width: 580px;
+        height: 96px;
+    }
+    .about-us-heading p{
+        font-size: 25px;
+        font-weight: 700;
+        line-height: 37px;
+        font-family: Inconsolata;
+        color: #232e3c;
+        margin-bottom: 4px;
+    }
+    .about-us-heading h2{
+        font-size: 39px;
+        font-weight: 700;
+        line-height: 46px;
+        font-family: Merriweather;
+        color: #000;
+        margin-bottom: 8px;
+    }
+    .about-us-para{
+        width: 540px;
+        height: 116px;
+    }
+    .about-us-para p{
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: #5e6e82;
+        margin-top: 16px;
+        margin-bottom: 28px;
+    }
+    .about-us-button{
+        width: 540px;
+        height: 36px;
+    }
+    .about-us-button button{
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-right: 52px;
+        padding-left: 52px;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: #4d5969;
+        background-color: #ffc554;
+        border: 0px;
+        border-radius: 4px;
+    }
+    .about-us-button button:hover{
+        color: #162231;
+        /* border: 1px solid #ffc554; */
+        background-color: #ffb011;
+        cursor: pointer;
+        transition: 0.1s;
+
+    }
+    .team-members{
+        width: 570px;
+        height: 511px;
+        margin-top: 48px;
+        display: flex;
+        flex-direction: column;
+    }
+    .team-colum-one{
+        width: 570px;
+        height: 255px;
+        display: flex;
+        flex-direction: row;
+
+    }
+    .member{
+        width: 189px;
+        height: 227px;
+        padding-right: 15px;
+        padding-left: 15px;
+        margin-bottom: 28.800px;    
+    }
+    .member-one{
+        width: 159px;
+        height: 227px;
+    }
+    .member-one img{
+        border-radius: 50%;
+        margin-bottom: 8px;
+    }
+    .member-one p{
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 24px;
+        color: #5e6e82;
+        font-family: Inconsolata;
+        text-align: center;
+    }
+    .member-one .owner-p{
+        font-size: 12.8px;
+        font-weight: 400;
+        line-height: 19.2px;
+        font-family: Inconsolata;
+        color: #5e6e82;
+    }
+    .contact-us-section{
+        width: 1265px;
+        height: 632px;
+        margin-top: -120px;
+        padding-top: 120px;
+        background-image: url(images/green.png);
+        background-position: left;
+        background-repeat: no-repeat; 
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .content-us-division{
+        width: 1140px;
+        height: 392px;
+        padding-right: 15px;
+        padding-left: 15px;
+        margin-left: 62.500px;
+        margin-right: 62.500px;
+    }
+    .contact-us-heading{
+        width: 1140px;
+        height: 160px;
+        text-align: center;
+    }
+    .contact-us-heading p{
+        font-size: 25px;
+        font-weight: 700;
+        line-height: 37px;
+        font-family: Inconsolata;
+        color: #232e3c;
+        margin-bottom: 4px;
+    }
+    .contact-us-heading h2{
+        font-size: 39px;
+        font-weight: 700;
+        line-height: 46px;
+        font-family: Inconsolata;
+        color: #000;
+        margin-bottom: 8px;
+    }
+    .contact-us-mini-boxes{
+        width: 1140px;
+        height: 232px;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+
+    }
+    .mini-boxes{
+        width: 300px;
+        height: 222px;
+        padding-left: 15px;
+        padding-right: 15px;
+        box-shadow: 0 .125rem .25rem rgba(0,0,0,.075);   
+        background-color: #fff; 
+        border-radius: 7px;
+        margin-left: 13px;
+        margin-right: 13px;
+
+    }
+    .mini-box{
+        width: 349px;
+        height: 232px;
+        padding-left: 48px;
+        padding-right: 20px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        border-radius: 5px;
+    }
+    .mini-box-map{
+        width: 281px;
+        height: 64px;
+        display: flex;
+        flex-direction: row;
+        margin-top: 28px;
+
+    }
+    .map-icon{
+        width: 18px;
+        height: 16px;
+    }
+    .map-content{
+        width: 255px;
+        height: 64px;
+    }
+    .map-content p{
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: #5e6e82;
+        margin-bottom: 16px;
+        margin-left: 10px;
+        margin-top: -7px;
+
+    }
+    .phone-icon{
+        width: 281px;
+        height: 24px;
+        display: flex;
+        flex-direction: row;
+    }
+    .phone-icon p{
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: #5e6e82;
+        margin-bottom: 16px;
+        margin-left: 10px;
+        margin-top: -4px;
+    }
+    .mail-icon{
+        width: 281px;
+        height: 24px;
+        display: flex;
+        flex-direction: row;
+        margin-top: 6px;
+    }
+    .mail-icon p{
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: #5e6e82;
+        margin-bottom: 16px;
+        margin-left: 10px;
+        margin-top: -4px;
+    }
+    .box-two{
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 24px;
+        color: #ff806e;
+        margin-bottom: 16px;
+        font-family: Inconsolata;
+    }
+    .monday-para{
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: #232e3c;
+    }
+    .timing-para{
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: #5e6e82;
+        margin-bottom: 16px;
+    }
+    .box-three p{
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: #5e6e82;
+        margin-left: -15px;
+
+    }
+    .box-three button{
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-right: 52px;
+        padding-left: 52px;
+        background-color: #ff5e48;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: #fff;
+        border: 0px;
+        border-radius: 4px;
+        margin-top: 16px;
+        margin-left: -15px;
+    }
+    .special:hover{
+        background-color: #fd1e00;
+        color: #fff;
+        cursor: pointer;
+        transition: 0.1s;
+
+    }
+    .box-three{
+        justify-content: center;
+        margin-left: -10px;
+        margin-top: 13px;
+        background-image: url(images/kisspng-soup.png);
+        background-size: 30%;
+        background-repeat: no-repeat;
+        background-position-x: 200px;
+        margin-top: -0.5px;
+    }
+    .input-section{
+        width: 1265px;
+        height: 603px;
+        padding-top: 120px;
+        background-color: #f9fafd;
+    }
+    .input-section-division{
+        width: 1140px;
+        height: 362px;
+        margin-left: 62px;
+        margin-right: 62px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .input-section-heading{
+        width: 1140px;
+        height: 118px;
+        padding-left: -15px;
+        padding-right: -15px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+
+    }
+    .input-heading-division{
+        width: 664px;
+        height: 118px;
+        padding-left: 15px;
+        padding-right: 15px;
+        }
+    .input-heading-division h2{
+        margin-bottom: 8px;
+        font-size: 39px;
+        font-weight: 700;
+        line-height: 46px;
+        font-family:Merriweather;
+        color: #000;
+        text-align: center;
+
+    }
+    .input-heading-division p{
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: #5e6e82;
+        margin-bottom: 16px;
+        text-align: center;
+    }
+    .input-section-forms{
+        width: 1110px;
+        height: 216px;
+        margin: 28px;
+        display: flex;
+        flex-direction: row;
+
+    }
+    .input-section-form{
+        width: 570px;
+        height: 216px;
+        padding-left: 15px;
+        padding-right: 15px;
+        display: flex;
+        flex-direction: column;
+
+    }
+    .form-one-name-box{
+        width: 540px;
+        height:35px;
+        border: 1px solid #d8e2ef;
+        padding-top: 3px;
+        padding-bottom: 3px;
+        padding-right: 16px;
+        padding-left: 16px;
+        margin-bottom: 16px;
+        border-radius: 5px;
+        cursor: text;
+        justify-content: left;
+        align-items: center;
+        display: flex;
+        font-size: 17px;
+        font-weight: 400;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: #98a8be;
+        background-color: #fff;
+    }
+    .form-check-box{
+        width: 540px;
+        height: 24px;
+        margin-bottom: 16px;
+        padding-left: 24px;
+        display: flex;
+        flex-direction: row;
+    }
+    .checkbox{
+        width: 1px;
+        height: 13px;
+        position: relative;
+        left: 24px;
+        right: 503px;
+        display: flex;
+        flex-direction: row;
+    }
+    .check-box-para p{
+        font-size: 19px;
+        font-weight: 500;
+        line-height: 24px;
+        font-family: Merriweather;
+        color: #5e6e82;
+        text-align: left;
+        justify-content: center;
+    }
+    .input-section-form-two{
+        width: 540px;
+        height: 156px;
+        border: 1px solid #d8e2ef;
+        display: flex;
+        font-size: 17px;
+        font-weight: 400;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: #98a8be;
+        background-color: #fff;
+        padding-left: 16px;
+        margin-bottom: 16px;
+        display: flex;
+        flex-direction: column;
+    }
+    .form-two-button button{
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-left: 52px;
+        padding-right: 52px;
+        font-size: 16px;
+        font-weight: 700;
+        font-family: Inconsolata;
+        color: #fff;
+        background-color: #1c4e949d;
+        border-radius: 6px;
+    }
+    .sildes-with-pizza-section{
+        width: 1265px;
+        height: 483px;
+        display: flex;
+        justify-content: center;
+
+    }
+    .sildes-with-pizza-section img{
+        position: relative;
+        top: 134px;
+        left: 965px;
+    }
+    .slides-with-pizza-division{
+        width: 1140px;
+        height: 243px;
+        padding-left: 15px;
+        padding-right: 15px;
+        margin-right: 62.500px;
+        margin-left: 62.500px;
+    }
+    .pizza-division-content{
+        width: 475px;
+        height: 243px;
+        padding-left: 15px;
+        padding-right: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        flex-direction:column;
+    }
+    .pizza-division-main-content{
+        width: 445px;
+        height: 214px;
+        display: flex;
+        flex-direction:column;
+
+    }
+    .star-icon-line{
+        width: 475px;
+        height: 24px;
+        justify-content: center;
+        display: flex;
+        margin-bottom: 8px;
+
+    }
+    .star-icon-line i{
+        color: #ff5d48e5;
+    }
+    .pizza-para p{ 
+        text-align: center;
+        display: flex;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        font-family: Inconsolata;
+        color: rgb(94, 110, 130);
+        margin-bottom: 16px;
+
+    }
+    .pizza-para .pizza-second-para{
+        font-size: 20px;
+        font-weight:700;
+        line-height: 30px;
+        font-family: Inconsolata;
+        margin-bottom: 16px;
+        color: #5e6e82;
+        justify-content: center;
+        display: flex;
+    }
+    .footer{
+        width: 1265px;
+        height: 316px;
+        background-color: #0b1727;
+    }
+    .footer-division{
+        width: 1140px;
+        height: 316px;
+        padding-left: 15px;
+        padding-right: 15px;
+        margin-left: 62.500px;
+        margin-right: 62.500px;
+        display: flex;
+        align-items: center;
+    }
+    .footer-spoon-img{
+        width: 125px;
+        height: 244px;
+        padding-right: 15px;
+        padding-left: 15px;
+        margin-top: 64px;
+    }
+    .footer-content{
+        width: 855px;
+        height: 188px;
+        padding-left: 15px;
+        padding-right: 15px;
+        margin-top: 64px;
+        margin-bottom: 64px;
+        display: flex;
+        flex-direction: row;
+    }
+    .footer-box-one{
+        width: 284px;
+        height: 179px;
+        padding-right: 15px;
+        padding-left: 15px;
+
+    }
+    .footer-box-one h3{
+        margin-top: 16px;
+        margin-bottom: 28px;
+        font-size: 25px;
+        font-weight: 500;
+        line-height: 30px;
+        font-family: Merriweather;
+        color: #fff;
+    }
+    .footer-box-one button{
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-right: 52px;
+        padding-left: 52px;
+        background-color: #ffc554;
+        border: 0px;
+        font-size: 13px;
+        font-weight: 700;
+        line-height: 24px;
+        color: #4d5969;
+        border-radius: 5px;
+    }
+    .footer-box-one button:hover{
+        color: #162231;
+        /* border: 1px solid #ffc554; */
+        background-color: #ffb011;
+        cursor: pointer;
+    }
+    .footer-box-two{
+        width: 213px;
+        height: 188px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .footer-box-two h6{
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 19px;
+        margin-bottom: 28px;
+        font-family: Inconsolata;
+        color: #fff;
+    }
+    .footer-box-two ul li{
+        font-size: 17px;
+        font-weight: 400;
+        line-height: 24px;
+        margin-bottom: 8px;
+        font-family: Inconsolata;
+        list-style: none;
+        color: #5e6e82;
+    }
+    .social-icons{
+        display: flex;
+        flex-direction: row;
+        gap:20px;
+    }
+    .social-icons li i:hover{
+       color: #f9fafd;
+       cursor: pointer;
+    }
+    .rolling-image{
+        z-index: 1;
+        overflow: hidden;
+        position: sticky;
+    }
+    .resources li:hover{
+       color: #f9fafd;
+       cursor: pointer;
+    }
+    .aboutli li:hover{
+       color: #f9fafd;
+       cursor: pointer;
+    }
+    .gave:hover{
+        color: #fff;
+        background-color: #0b1727;
+        cursor: pointer;
+        
+    }
+    .gave{
+        border: none;
+    }
+    .now p:hover{
+        cursor: pointer;
+        color: black;
+        
+    }
+
+    
+    /* .slide-left {
+  animation: 1.2s slide-left;
+}
+@keyframes slide-left {
+  from {
+    margin-left: 2%;
+  }
+  to {
+    margin-left: 0%;
+  }
+}
+.slide-right {
+  animation: 3s slide-right;
+}
+@keyframes slide-right {
+  from {
+    margin-left: 2%;
+  }
+  to {
+    margin-left: 0%;
+  }
+} */
+   .slide-up {
+      transform: translateY(100%);
+      animation: slideUp 1s ease-out forwards;
+      overflow: hidden;
+    }
+
+    @keyframes slideUp {
+      to {
+        transform: translateY(0);
+      }
+    } 
+    .slide-text-up {
+      position: absolute;
+      bottom: -100%;
+      left: 0;
+      width: 100%;
+      animation: slideUp 1.5s ease-out forwards;
+    }
+     .rolling-image {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transform: translateX(-150%) rotate(0deg);
+      animation: rollIn 2s ease-out forwards;
+    }
+
+    @keyframes rollIn {
+      to {
+        transform: translateX(0) rotate(360deg);
+      }
+    }
+
+    /* Css media quries for mobile devices */
+    
+
+
+    
+    
+
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+    
+    
+
+    </style>
+
+</head>
+<body>
+   <header>
+      <div>
+        <img src="images/logo.png">
+      </div>
+      <div class="header-div">
+        <nav>
+            <ul>
+                <a href="#home"><li class="one">Home</li></a>
+                <a href="#menu"><li>Menu</li></a>
+                <a href="#gallery"><li>Gallery</li></a>
+                <a href="#about"><li>About</li></a>
+                <a href="#contact"><li>Contact</li></a>
+                <a href="#input" ><li>Components</li></a>
+            </ul>
+        </nav>
+      </div>
+      <div class="header-button">
+        <a href="#contact" target="_blank"><button>MAKE A RESERVATION</button></a>
+        
+      </div>
+   </header> 
+   
+   
+   
+   <section class="hero-section" id="home">
+    <div class="hero-one">
+        <div class="h-child-one">
+            <img class="rolling-image" src="images/plate.png" alt="" width="100%" height="100%">
+        </div>
+    </div>
+    <div class="hero-two">
+        <div class="hero-heading">
+            <h1><span class="s-one">The Spectacle</span> <span class="s-two">Before Us</span><br><span class="s-two">Was Indeed</span> <span class="s-one">Sublime.</span> </h1>
+        </div>
+        <div class="hero-para">
+            <p>Apparently, we had reached a great height in the atmosphere, for the sky was a dead black, and which lifts the horizon of the sea to the level of the spectator on a hillside.</p>
+        </div>
+        <div class="hero-button">
+            <a href="#odering" target="_blank"><button class="h-button-one">ORDER ONLINE</button></a>
+            <a href="#contact" target="_blank"><button class="h-button-two">OUR LOCATION</button></a>
+            
+        </div>
+    </div>
+   </section>
+
+   
+   
+   <section class="menu-section" id="menu">
+      <div class="menu-div">
+           <div class="menu-heading">
+               <p>Menu</p>
+               <h2>Taste Our Foods & Enjoy</h2>
+           </div>
+           <div class="menu-img">
+                <div class="inner-div">
+                    <div class="slides slide-one">
+                        <p>SPICY CHICKEN  <br>SPAGHETTI</p>
+                        <h1>Served with green chillies</h1>
+                    </div>
+                    <div class="slides slide-two">
+                        <p>BLUEBERRY MILK <br>SMOOTHIE</p>
+                        <h1>with fresh papermint</h1>
+                    </div>
+                    <div class="slides slide-three">
+                        <p>SMOKED BEEF <br>SUB-SANDWITCH</p>
+                        <h1>slow cooked beef sub</h1>
+                    </div>
+                    <div class="slides slide-four">
+                         <p>PUMPKIN SPICE <br>JUICE</p>
+                        <h1>chiled drink with cinamen</h1>
+                    </div>
+                </div>
+           </div>
+      </div>
+   </section>
+   
+   
+   <section class="order-section" id="odering">
+        <div class="order-section-division">
+            <div class="final-division">
+                <div class="icon-nav-bar">
+                    <div class="mini-icon-boxes">
+                        <i class="fa-solid fa-mug-saucer"></i>
+                        <span>Breakfast</span>
+                    </div>
+                    <div class="mini-icon-boxes">
+                        <i class="fa-solid fa-utensils"></i>
+                        <span>Lunch</span>
+                    </div>
+                    <div class="mini-icon-boxes">
+                        <i class="fa-solid fa-drumstick-bite"></i>
+                        <span>Dinner</span>
+                    </div>
+                    <div class="mini-icon-boxes">
+                        <i class="fa-solid fa-cake-candles"></i>
+                        <span>Desserts</span>
+                    </div>
+                    <div class="mini-icon-boxes">
+                        <i class="fa-solid fa-champagne-glasses"></i>
+                        <span>Drinks</span>
+                    </div>
+                </div>
+                <div class="order-items">
+                    <img src="images/egg.png" width="200px" height="165px" class="slide-right">
+                    <div class="order-item-rows">
+                        <div class="order-row row-one">
+                            <div class="row-content-box">
+                                <div class="content-heading-box">
+                                    <h6>BREAKFAST BOWL</h6>
+                                    <p>$8.50</p>
+                                </div>
+                                <div class="content-para-box">
+                                    <p>Black Bean Cake, Greens, Tomato & Avocado Pico drizzled with Lime Cream (Add egg $1)</p>
+                                </div>
+                            </div>
+                            <div class="row-content-box">
+                                <div class="content-heading-box">
+                                    <h6>EGG SANDWICH</h6>
+                                    <p>$7.50</p>
+                                </div>
+                                <div class="content-para-box">
+                                    <p>Everything Bagel with Cream Cheese, Bacon, Tomato, Red Onion, Basil Pesto, Arugula</p>
+                                </div>
+                            </div>
+                            <div class="row-content-box">
+                                <div class="content-heading-box">
+                                    <h6>BREAKFAST BURRITO</h6>
+                                    <p>$9.50</p>
+                                </div>
+                                <div class="content-para-box">
+                                    <p>Three Scrambled Eggs, Cheddar, our Housemade Black Bean Cake, Avocado, Pico, & Lime Cream</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-row row-two">
+                            <div class="row-content-box">
+                                <div class="content-heading-box">
+                                    <h6>VEGGIE JAMMIE</h6>
+                                    <p>$5.50</p>
+                                </div>
+                                <div class="content-para-box">
+                                    <p>Everything Bagel with our Homemade Tofu Herb Spread, Cucumber Tomato, Red Onion, & Arugula</p>
+                                </div>
+                            </div>
+                            <div class="row-content-box">
+                                <div class="content-heading-box">
+                                    <h6>BAGEL WITH CREAM CHEESE</h6>
+                                    <p>$6.00</p>
+                                </div>
+                                <div class="content-para-box" style="margin-top: 15px;">
+                                    <p>Plain, Cranberry, or Everything</p>
+                                </div>
+                            </div>
+                            <div class="row-content-box" style="margin-top: -20px;">
+                                <div class="content-heading-box">
+                                    <h6>BREAKFAST PASTRIES</h6>
+                                    <p>$9.00</p>
+                                </div>
+                                <div class="content-para-box">
+                                    <p>Three Scrambled Eggs, Cheddar, our Housemade Black Bean Cake, Avocado, Pico, & Lime Cream</p>
+                                </div>
+                            </div>
+                            <div class="row-content-box">
+                                <div class="content-heading-box">
+                                    <h6>FRIED EGG</h6>
+                                    <p>$9.50</p>
+                                </div>
+                                <div class="content-para-box">
+                                    <p>Three Fried Eggs, house hot sauce, local cheddar mac, lettuce, pickle & onion on a sesame roll</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-row row-three">
+                            <div class="row-content-box">
+                                <div class="content-heading-box" style="margin-bottom: 15px;">
+                                    <h6>SMOKED SALMON BAGEL</h6>
+                                    <p>$9.50</p>
+                                </div>
+                                <div class="content-para-box">
+                                    <p>Smoked Salmon, Capers, House Pickled Red Onions, & Cream Cheese served on a Toasted Bagel</p>
+                                </div>
+                            </div>
+                            <div class="row-content-box">
+                                <div class="content-heading-box" style="margin-bottom: -15px;">
+                                    <h6>BBREAKFAST JAMMIE</h6>
+                                    <p>$6.50</p>
+                                </div>
+                                <div class="content-para-box" style="margin-top: 15px;">
+                                    <p>Everything Bagel with Cream Cheese, Bacon, Tomato, Red Onion, Basil Pesto, Arugula</p>
+                                </div>
+                            </div>
+                            <div class="row-content-box" style="margin-top: -20px;">
+                                <div class="content-heading-box">
+                                    <h6>AVOCADO TOAST</h6>
+                                    <p>$7.50</p>
+                                </div>
+                                <div class="content-para-box">
+                                    <p>Crushed Avocado topped with MV Sea Salt on Toasted Multigrain</p>
+                                </div>
+                            </div>
+                            <div class="row-content-box">
+                                <div class="content-heading-box">
+                                    <h6>AVOCADO TOAST</h6>
+                                    <p>$6.50</p>
+                                </div>
+                                <div class="content-para-box">
+                                    <p>Crushed Avocado topped with MV Sea Salt on Toasted Multigrain</p>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                    <img class="order-row-bread-img slide-left" src="images/bread.png" width="400px" height="106px">
+            </div>
+        </div>
+   </section>
+
+
+
+   <section class="ordering-section">
+    <div class="ordering-section-content">
+        <div class="ordering-section-content-division">
+            <div class="ordering-section-img">
+                <img class="slide-up" src="images/fried-clipart-transparent-background-7.png" width="295px" height="350px">
+            </div>
+            <div class="ordering-content-div">
+                <p>hungry?</p>
+                <h4>We will home deliver!</h4>
+                <a href="#menu" target="_blank"><button>MAKE AN ORDER</button></a>
+            </div>
+        </div>
+    </div>
+   </section>
+
+
+   <section class="hiring-section" id="hiring">
+    <div class="hiring-section-division">
+        <div class="hiring-section-content">
+            <p>Catering</p>
+            <h2>We Manage Your Events</h2>
+            <p class="multiples-lines">Allow our Chef to deliver the perfect private dinner or cocktail party experience in your home; or let us simply add a little extra flavor to your next office meeting, boat trip, or beach picnic. By partnering with our sibling location Rosewater Wine & Spirits, we can offer a full array of bar services and beverage selections. Email us to learn more.</p>
+        </div>
+        <div class="img-with-button">
+            <div class="img-with-button-div">
+                <img src="images/pancake_PNG94.png" width="282px" height="197px">
+            </div>
+            <div class="img-with-button-div iwb-para">
+                <p>We Cater in Weddings,<br>
+                   Corporate Functions </br>
+                   and Events</p>
+                   <a href="#about" target="_blank"><button style="justify-content: center;">HIRE US NOW</button></a>
+            </div>
+        </div>
+    </div>
+   </section>
+
+
+   <section class="gallery-section" id="gallery">
+    <div class="gallery-section-division">
+        <div class="gallery-large-img">
+            <img src="images/bigimg.jpg" width="100%" height="100%">
+        </div>
+        <div class="gallery-small-images">
+            <div class="gallery-row-one">
+                <div class="row-one-img-one i-one">
+                    <img src="images/1.jpg" width="100%" height="100%">
+                </div>
+                <div class="row-one-img-one i-one">
+                    <img src="images/2.jpg" width="100%" height="100%">
+                </div>
+                <div class="row-one-img-one i-one">
+                    <img src="images/3.jpg" width="100%" height="100%">
+                </div>
+            </div>
+            <div class="gallery-row-two">
+                <div class="row-one-img-one i-one">
+                    <img src="images/4.jpg" width="100%" height="100%">
+                </div>
+                <div class="row-one-img-one i-one">
+                    <img src="images/5.jpg" width="100%" height="100%">
+                </div>
+                <div class="row-one-img-one i-one">
+                    <img src="images/6.jpg" width="100%" height="100%">
+                </div>
+            </div>
+        </div>
+    </div>
+    
+   </section>
+
+
+   <section class="about-us-section" id="about">
+    <div class="about-section-division">
+        <div class="about-us-content">
+            <div class="about-us-heading">
+                <p>About Us</p>
+                <h2>Who Are We?</h2>
+            </div>
+            <div class="about-us-para">
+                <p>We are a chain of theme restaurant founded in 1971 in London. In 1979, the cafe began covering its walls with rock and roll memorabilia, a tradition which expanded to others in the chain.</p>
+            </div>
+            <div class="about-us-button">
+                <a href="#pizza" target="_blank"><button>LEARN MORE</button></a>
+            </div>
+            <div class="team-members">
+                <div class="team-colum-one">
+                    <div class="member">
+                        <div class="member-one">
+                            <img src="images/m1.png" width="159px" height="159px">
+                            <p>Gordon Ramsey</p>
+                            <p class="owner-p">Owner & Founder</p>
+                        </div>
+                    </div>
+                    <div class="member">
+                        <div class="member-one">
+                            <img src="images/m2.png" width="159px" height="159px">
+                            <p>Gordon Ramsey</p>
+                            <p class="owner-p">Owner & Founder</p>
+                        </div>
+                    </div>
+                    <div class="member">
+                        <div class="member-one">
+                            <img src="images/m3.png" width="159px" height="159px">
+                            <p>Gordon Ramsey</p>
+                            <p class="owner-p">Owner & Founder</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-colum-one">
+                    <div class="member">
+                        <div class="member-one">
+                            <img src="images/m4.png" width="159px" height="159px">
+                            <p>Gordon Ramsey</p>
+                            <p class="owner-p">Owner & Founder</p>
+                        </div>
+                    </div>
+                    <div class="member">
+                        <div class="member-one">
+                            <img src="images/m5.png" width="159px" height="159px">
+                            <p>Gordon Ramsey</p>
+                            <p class="owner-p">Owner & Founder</p>
+                        </div>
+                    </div>
+                    <div class="member">
+                        <div class="member-one">
+                            <img src="images/m6.png" width="159px" height="159px">
+                            <p>Gordon Ramsey</p>
+                            <p class="owner-p">Owner & Founder</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <img class="slide-left" style="align-self: center; margin-bottom: 90px;" src="images/soup.png" width="50%" height="50%">
+
+   </section>
+
+
+
+   <section class="contact-us-section" id="contact">
+    <div class="content-us-division">
+        <div class="contact-us-heading">
+            <p>Location & Timing</p>
+            <h2>Contact with us</h2>
+        </div>
+        <div class="contact-us-mini-boxes">
+            <div class="mini-boxes">
+                <div class="mini-box">
+                    <div class="mini-box-map">
+                        <div class="map-icon">
+                            <i class="fa-solid fa-map" style="color: #ff806e;"></i>
+                        </div>
+                        <div class="map-content now">
+                            <p>Av. Paz Soldán 290, San <br>
+                            Isidro, Lima 27 - Peru</p>
+                        </div>
+                    </div>
+                    <div class="phone-icon now">
+                        <i class="fa-solid fa-phone" style="color: #ff806e;"></i>
+                        <p>+511 442-2777</p>
+                    </div>
+                    <div class="mail-icon now">
+                        <i class="fa-solid fa-envelope" style="color: #ff806e;"></i>
+                        <p>mail@restaurantpro.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mini-boxes">
+                <div class="mini-box box-two">
+                    <p>Hours of service</p>
+                    <p class="monday-para">Monday to Saturday</p>
+                    <p class="timing-para">1:00 pm - 3:00 pm and <br>
+                    7:00 pm - 11:00 pm</p>
+                    <p class="monday-para">Sunday</p>
+                    <p class="timing-para">12:30 pm - 3:30 pm</p>
+                </div>
+            </div>
+            <div class="mini-boxes">
+                <div class="mini-box box-three">
+                        <p>Telephone support:</p>
+                            <p class="timing-para" style="font-weight: 400;">Monday to Saturday from <br>
+                            9:00 am to 9:00 pm</p>
+                            <a href="#pizza" target="_blank"><button class="special">MAKE A RESERVATION</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   </section>
+
+
+
+   <section class="input-section" id="input">
+    <div class="input-section-division">
+        <div class="input-section-heading">
+            <div class="input-heading-division">
+                <h2>Feel free to drop us a line!</h2>
+                <p>Let's talk if you have any query or suggestion. We are open to learn from you. <br>
+                 So don't hesitate to reach us anytime.</p>
+            </div>
+        </div>
+        <div class="input-section-forms">
+            <div class="input-section-form">
+                <div class="form-one-name-box">
+                    <p style="cursor: text;">Your Name</p>
+                </div>
+                <div class="form-one-name-box">
+                    <p>Subject</p>
+                </div>
+                <div class="form-one-name-box">
+                    <p>Email Address</p>
+                </div>
+                <div class="check-box-para">
+                    <p>Send me a copy</p>
+                </div>
+            </div>
+            
+            <div class="input-section-form">
+                <div class="input-section-form-two" style="width: 100%; border-radius: 4px;">
+                <p>Type your message here</p>
+            </div>
+            <div class="form-two-button">
+                <button class="gave">GIVE US A SHOT</button>
+            </div>
+            </div>
+            
+        </div>
+    </div>
+   </section>
+
+
+
+   <section class="sildes-with-pizza-section" id="pizza">
+    <img class="slide-left" src="images/pizza2.png" width="300px" height="348px">
+    <div class="slides-with-pizza-division">
+        <div class="pizza-division-content">
+            <i class="fa-solid fa-quote-left fa-xl" style="margin-bottom: 16px;"></i>
+            <div class="pizza-division-main-content">
+                <div class="star-icon-line">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>                   
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="pizza-para">
+                    <p>Restaurant & Cafe, we aim at promoting the foodstuff industry through the branches , we establish and through the new dishes. and integrate between different cultures, by merging different Oriental and its western recipes</p>
+                    <p class="pizza-second-para">-Lily Rose</p>
+                </div>
+            </div>
+        </div>
+    </div>
+   </section>
+
+
+
+   <section class="footer">
+    <div class="footer-division">
+        <div class="footer-spoon-img">
+            <img class="slide-up" src="images/pngfood2.png" width="100%" height="100%">
+        </div>
+        <div class="footer-content">
+            <div class="footer-box-one">
+                <img src="images/logo.png">
+                <h3>Want To Taste <br>
+                Our Food?</h3>
+                <a href="#menu" target="_blank"><button>ORDER ONLINE</button></a>
+            </div>
+            <div class="footer-box-two">
+                <h6>ABOUT</h6>
+                <ul class="aboutli">
+                    <a href="#about" target="_blank" style="text-decoration: none;"><li>About</li></a>
+                    <a href="#menu" target="_blank" style="text-decoration: none;"><li>Services</li></a>
+                    <a href="#contact" target="_blank" style="text-decoration: none;"><li>Careers</li></a>
+                    <a href="#hiring" target="_blank" style="text-decoration: none;"><li>Hire Us</li></a>
+                </ul>
+            </div>
+            <div class="footer-box-two">
+                <h6>RESOURCES</h6>
+                <ul class="resources">
+                    <a href="#home" style="text-decoration: none;" target="_blank"><li>Term</li></a>
+                    <a href="#home" style="text-decoration: none;" target="_blank"><li>Help</li></a>
+                    <a href="#home" style="text-decoration: none;" target="_blank"><li>Privacy</li></a>
+                    
+                </ul>
+                <ul class="social-icons">
+                    <a href="https://facebook.com" target="_blank"><li><i class="fa-brands fa-facebook-f"></i></li></a>
+                    <a href="https://instagram.com" target="_blank"><li><i class="fa-brands fa-instagram"></i></li></a>
+                    <a href="https://google.com" target="_blank"><li><i class="fa-brands fa-google-plus-g"></i></li></a>
+                </ul>
+                
+            </div>
+        </div>
+        
+    </div>
+   </section>
+
+
+   
+</body>
+</html>
