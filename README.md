@@ -59,4 +59,4 @@ Special thanks to my instructor for providing the design and guidance that helpe
 
 ---
 
-**Built with ❤️ by Kashif**
+**Developed by Kashif**
